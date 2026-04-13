@@ -1,0 +1,30 @@
+[
+  {
+    "id": "exp_1",
+    "title": "Groceries",
+    "amount": 96.5,
+    "category": "food",
+    "date": "2026-04-02"
+  },
+  {
+    "id": "exp_2",
+    "title": "Metro Pass",
+    "amount": 42,
+    "category": "transport",
+    "date": "2026-04-05"
+  },
+  {
+    "id": "exp_3",
+    "title": "Monthly Rent",
+    "amount": 950,
+    "category": "rent",
+    "date": "2026-04-01"
+  },
+  {
+    "id": "exp_4",
+    "title": "Cinema",
+    "amount": 18,
+    "category": "entertainment",
+    "date": "2026-04-08"
+  }
+]
